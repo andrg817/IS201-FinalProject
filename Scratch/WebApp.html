@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Disc Golf Challenge</title>
+    <link rel="stylesheet" href="WebApp.css">
+
+</head>
+<body>
+
+    <h1>Disc Golf Challenge</h1>
+    <p>Aim your disc, choose your power, and get it in the basket!</p>
+
+    <!-- Game Information -->
+    <div id="game-info">
+        <h2>Score: <span id="score">0</span></h2>
+        <p id="instructions">Drag from the disc to aim, then release to throw!</p>
+    </div>
+
+    <!-- Game Area -->
+    <div id="game-area">
+
+        <!-- Tee Pad -->
+        <div id="tee-pad"></div>
+
+        <!-- Basket -->
+        <div id="basket">
+            <div id="basket-chain"></div>
+            <div id="basket-target"></div>
+        </div>
+
+        <!-- Disc -->
+        <div id="disc"></div>
+
+        <!-- Aiming Arrow -->
+        <div id="aim-arrow"></div>
+
+    </div>
+
+    <!-- Game Over Message -->
+    <div id="game-over">
+        <h2>Nice Shot!</h2>
+        <p>Your final score: <span id="final-score">0</span></p>
+        <button id="play-again">Play Again</button>
+    </div>
+
+    <script src="WebApp.js"></script>
+</body>
+</html>

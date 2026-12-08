@@ -1,0 +1,107 @@
+body {
+    background-color: #e8f5e9;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    color: darkgreen;
+}
+
+#game-info {
+    margin: 20px;
+}
+
+#game-area {
+    position: relative;
+    width: 800px;
+    height: 450px;
+    max-width: 100%;
+    margin: 0 auto;
+    background-color: #79bd68;
+    border: 5px solid darkgreen;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* Tee Pad */
+#tee-pad {
+    position: absolute;
+    width: 90px;
+    height: 55px;
+    background-color: #b0b0b0;
+    border: 3px solid #555;
+    border-radius: 5px;
+    left: 50px;
+    top: 195px;
+}
+
+/* Basket */
+#basket {
+    position: absolute;
+    width: 55px;
+    height: 75px;
+    right: 65px;
+    top: 175px;
+}
+
+/* Basket Target */
+#basket-target {
+    position: absolute;
+    width: 45px;
+    height: 35px;
+    background-color: #e53935;
+    border: 3px solid #333;
+    border-radius: 5px 5px 12px 12px;
+    bottom: 0;
+    left: 2px;
+}
+
+/* Basket Chain */
+#basket-chain {
+    position: absolute;
+    width: 5px;
+    height: 40px;
+    background-color: silver;
+    left: 24px;
+    top: 0;
+}
+
+/* Disc */
+#disc {
+    position: absolute;
+    width: 25px;
+    height: 25px;
+    background-color: #ffeb3b;
+    border: 3px solid #333;
+    border-radius: 50%;
+    left: 80px;
+    top: 210px;
+    z-index: 5;
+}
+
+/* Aiming Arrow */
+#aim-arrow {
+    position: absolute;
+    height: 4px;
+    background-color: yellow;
+    transform-origin: left center;
+    display: none;
+    z-index: 10;
+}
+
+#aim-arrow::after {
+    content: "";
+    position: absolute;
+    right: -2px;
+    top: -6px;
+    border-left: 12px solid yellow;
+    border-top: 8px solid transparent;
+    border-bottom: 8px solid transparent;
+}
+/* Game Over Screen */
+#game-over {
+    display: none;
+}
